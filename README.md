@@ -16,7 +16,7 @@
   
 <p>:mailbox: I am always looking for self-motivated students who are excited about Reinforcement Learning, Embodied AI, and Robot learning.</p>
   
-<div style="magin-top: -10px"></div><p> :runner: I've been really into shuffle dance for ten years now — it's a big passion of mine! I also love electronic music, although lately my ears haven't been cooperating... 😩
+<div style="magin-top: -10px"></div><p> :runner: I've been really into shuffle dance for ten years now, it's a big passion of mine! I also love electronic music, although lately my ears haven't been cooperating... 😩
 
 <p> :smile_cat: <i style="color: red; display: inline;"> Feel free to contact me by email if you are interested in discussing or collaborating with me.</i></p>
 
@@ -34,6 +34,12 @@
 
 # 📑 Papers
 See [My Google Scholar Profile](https://scholar.google.com/citations?user=U9tjvNUAAAAJ&hl=zh-CN) or [My Homepage](https://yeshenpy.github.io) for more details.
+* **[ICML 2026 SpotLight] SOTA in Continual RL :boom:** 	
+Neuro-evolutionary Continual Reinforcement Learning. [Repo](https://github.com/yeshenpy/Nevo-CRL)
+* **[ICML 2026]** TACTIC: Task-Aware Sparse Coordination Graphs for Multi-Task Multi-agent Reinforcement Learning.
+* **[ICML 2026]** HPS: Hyperspherical Parameter Sharing for Efficient Multi-Agent Reinforcement Learning.
+* **[ICLR 2026]** Embodied-R1: Reinforced Embodied Reasoning for General Robotic Manipulation. [Repo](https://embodied-r1.github.io/)
+* **[ICLR 2026]** From Seeing to Doing: Bridging Reasoning and Decision for Robotic Manipulation.   [Repo](https://github.com/pickxiguapi/Embodied-FSD)
 * **[NeurIPS 25] SOTA in reward design :boom:** LaRes: Evolutionary Reinforcement Learning with LLM-based Adaptive Reward Search. [Repo](https://github.com/yeshenpy/LaRes)
 * **[NeurIPS 25] SOTA performance :wave:** COLA: Towards Efficient Multi-Objective Reinforcement Learning with Conflict Objective Regularization in Latent Space. [Repo](https://github.com/yeshenpy/COLA)
 * **[NeurIPS 25] The first ERL method for floorplanning :triangular_flag_on_post:**. CORE: Collaborative Optimization with Reinforcement Learning and Evolutionary Algorithm for Floorplanning. [Repo](https://github.com/yeshenpy/CORE)
