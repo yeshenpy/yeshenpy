@@ -12,7 +12,7 @@
 
 
 <h3>🏠 <a href="https://yeshenpy.github.io" target="_blank">Homepage</a></h3>
-<p>:speaker: Hi! I am <strong>Pengyi Li (李鹏翼)</strong>, Associate Professor at <a href="http://rl.beiyang.ren/" target="_blank">TJU RL Lab</a> @ Tianjin University (TJU), During my Ph.D. studies, I was advised by <a href="http://www.icdai.org/jianye.html">Prof. Jianye Hao</a>.</p>
+<p>:speaker: Hi! I am <strong>Pengyi Li (李鹏翼)</strong> at <a href="http://rl.beiyang.ren/" target="_blank">TJU RL Lab</a> @ Tianjin University (TJU), During my Ph.D. studies, I was advised by <a href="http://www.icdai.org/jianye.html">Prof. Jianye Hao</a>.</p>
   
 <p>:mailbox: I am always looking for self-motivated students who are excited about Reinforcement Learning, Embodied AI, and Robot learning.</p>
   
