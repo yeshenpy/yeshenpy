@@ -34,16 +34,15 @@
 
 # 📑 Papers
 See [My Google Scholar Profile](https://scholar.google.com/citations?user=U9tjvNUAAAAJ&hl=zh-CN) or [My Homepage](https://yeshenpy.github.io) for more details.
-* **[ICML 2026 SpotLight] SOTA in Continual RL :boom:** 	
-Neuro-evolutionary Continual Reinforcement Learning. [Repo](https://github.com/yeshenpy/Nevo-CRL)
+* **[ICML 2026]** Neuro-evolutionary Continual Reinforcement Learning. [Repo](https://github.com/yeshenpy/Nevo-CRL)
 * **[ICML 2026]** TACTIC: Task-Aware Sparse Coordination Graphs for Multi-Task Multi-agent Reinforcement Learning.
 * **[ICML 2026]** HPS: Hyperspherical Parameter Sharing for Efficient Multi-Agent Reinforcement Learning.
 * **[ICLR 2026]** Embodied-R1: Reinforced Embodied Reasoning for General Robotic Manipulation. [Repo](https://embodied-r1.github.io/)
 * **[ICLR 2026]** From Seeing to Doing: Bridging Reasoning and Decision for Robotic Manipulation.   [Repo](https://github.com/pickxiguapi/Embodied-FSD)
-* **[NeurIPS 25] SOTA in reward design :boom:** LaRes: Evolutionary Reinforcement Learning with LLM-based Adaptive Reward Search. [Repo](https://github.com/yeshenpy/LaRes)
-* **[NeurIPS 25] SOTA performance :wave:** COLA: Towards Efficient Multi-Objective Reinforcement Learning with Conflict Objective Regularization in Latent Space. [Repo](https://github.com/yeshenpy/COLA)
-* **[NeurIPS 25] The first ERL method for floorplanning :triangular_flag_on_post:**. CORE: Collaborative Optimization with Reinforcement Learning and Evolutionary Algorithm for Floorplanning. [Repo](https://github.com/yeshenpy/CORE)
-* **[ICML 25 WM Workshop] Best Paper :trophy:** EmbodiedScene: Towards Automated Generation of Diverse and Realistic Scenes for Embodied AI.
+* **[NeurIPS 25]** LaRes: Evolutionary Reinforcement Learning with LLM-based Adaptive Reward Search. [Repo](https://github.com/yeshenpy/LaRes)
+* **[NeurIPS 25]** COLA: Towards Efficient Multi-Objective Reinforcement Learning with Conflict Objective Regularization in Latent Space. [Repo](https://github.com/yeshenpy/COLA)
+* **[NeurIPS 25]**. CORE: Collaborative Optimization with Reinforcement Learning and Evolutionary Algorithm for Floorplanning. [Repo](https://github.com/yeshenpy/CORE)
+* **[ICML 25 WM Workshop]** EmbodiedScene: Towards Automated Generation of Diverse and Realistic Scenes for Embodied AI.
 * **[ICML 25]** R*: Efficient Reward Design via Reward Structure Evolution and Parameter Alignment Optimization with Large Language Models.
 * **[NeurIPS 24]** CleanDiffuser: An Easy-to-use Modularized Library for Diffusion Models in Decision Making, [Repo](https://github.com/CleanDiffuserTeam/CleanDiffuser)
 * **[NeurIPS 24]** DiffuserLite: Towards Real-time Diffusion Planning, [Repo](https://github.com/diffuserlite/diffuserlite.github.io)
